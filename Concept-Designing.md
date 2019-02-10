@@ -7,9 +7,9 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 
 |Sl.No.|Inputs    |Outputs    |
 |------|----------|-----------|
-|1.|Electrical Energy|Sound and Heat|
-|2.|Plastic and Paper|Crushed waste|
-|3.|Program to sense waste|LED and Buzzer|
+|1.|(ENERGY) Electrical Energy|(ENERGY) Sound and Heat|
+|2.|(MATERIAL) Plastic and Paper|(MATERIAL) Crushed waste|
+|3.|(DATA) Program to sense waste|(DATA) LED and Buzzer|
 
 ## Black Box
 
