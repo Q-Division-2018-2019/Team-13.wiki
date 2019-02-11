@@ -7,46 +7,56 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 
 |Sl.No.|Inputs    |Outputs    |
 |------|----------|-----------|
-|1.|(ENERGY) Electrical Energy|(ENERGY) Sound and Heat|
-|2.|(MATERIAL) Plastic and Paper|(MATERIAL) Crushed waste|
-|3.|(DATA) Program to sense waste|(DATA) LED and Buzzer|
+|1.| Electrical Energy|Sound and Heat|
+|2.| Plastic and Paper| Crushed waste|
+|3.| Data|Movement and collection of waste|
 
 ## Black Box
 
 ![](https://www.guru99.com/images/stories/blackbox.png)
-![](https://user-images.githubusercontent.com/46914317/52536240-d89f6f00-2d7d-11e9-88ee-a98f883d56df.jpg)
+
 ***
 # Functions of the system
-1.Waste sensing.
+1.Sense the waste.
 
-2.Crush waste.
+2.Collect the waste.
 
-3.Buzzer indication. 
+3.Crushing.
 
-4.Unloading waste.
+4.Buzzer indication. 
 
-5.Sense living organisms.
-
-***
-## Functional structure(write detailed system, subfunction for each use case)
-
-|User cases|Sub functions|
-|----------|-------------|
-|Waste sensing|Sense the waste, give light indication, collect the waste, put it into the bin|
-|Crushing waste|Sense the material, crush it, crush only one item at a time|
-|Buzzer indication|Detect the waste level in the bin, activate the buzzer, stop collecting waste|
-|Unloading waste|Receive signals from remote, lift the bin and rotate towards garbage collecting bin, go back to original position|
-|Sense living organisms|Sense any living organism, turn over other direction , continue collecting waste|
+5.Unloading waste.
 
 ***
-## Morphological chart exploring the alternative means of achieving the subfunctions
-|Functions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
-|---------|------|------|------|------|------|
-|waste sensing|sensors with LED light indication|cameras or vision tests|remote sensors|contact switches|ultrasonic sensors|
-|crushing waste|sensors and hydraulic press|
-|buzzer indication|
-|unloading waste|
-|sense living organisms|
+## Functional structure [write detailed system subfunctions for each user case]
+|User case|Sub functions|
+|---------|-------------|
+|Sense the waste|Detect the waste, Give indication|
+|Collect the waste|Pick the waste|
+|Crushing| Crush waste at particular intervals of time, Put waste in the bin|
+|Indication when bin is full|Detect waste level in the bin, indication, stop collecting waste|
+|Unloading waste|Receive signal, Lift the bin and rotate to dump waste, Go back to original position| 
+
+***
+## Morphological chart by exploring the other alternative means of achieving the sub functions
+|Sub functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|-------------|------|------|------|------|
+|Detection of waste|Radar sensing![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8lVqYb0FzfPg_gaSzhjy1EmqhANi6XNHuh5dOnsOyjQJZGMFS)|Camera sensor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9XmXlGUAWB2Mbh3sXX64Sj20nJ0aOSTdTTkaxwwi0r0Fi7rkg)|Photoelectric sensor![](https://5.imimg.com/data5/TR/LD/MY-3905351/photoelectric-sensor-switch-250x250.jpg)|Ultrasonic sensor![](https://ae01.alicdn.com/kf/HTB1K9qwCFuWBuNjSszbq6AS7FXal/Ultrasonic-Sonar-Module-Radiolink-Transmitting-Receiving-Hybrid-Ultrasonic-Sensor-SU04-for-PIXHAWK-MINI-PIX-Flight-Controller.jpg_640x640.jpg)|
+|Indication|Light indication![](https://www.sparkpcb.com/images/watermarked/1/detailed/2/16mm_220V_AC_Green_Colour_Panel_LED_Light_Indicator1.jpg)|Buzzer indication![](https://sc01.alicdn.com/kf/HTB1lgqrb5AKL1JjSZFoq6ygCFXaG/AD22-22MSD-Buzzer-indicator-light-with-CE.jpg_350x350.jpg)|LCD display![](https://5.imimg.com/data5/VG/FY/MY-43948449/16-x-2-lcd-display-500x500.jpg)
+|Picking waste|Vaccum pump![](https://i.ebayimg.com/images/g/kUIAAOSwMZJa9P4t/s-l300.jpg)|robotic arm![](https://www.trossenrobotics.com/Shared/Images/Product/PincherX-100-Robot-Arm/pin100_1.jpg)|3 Jaw gripper![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/16981456eca6e1498eb96dc9785f1c33/large.JPG)|
+|crushing|Jaw crusher![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG4UAibK58BnO6AMTiSx16B7rKcpa8AQC8SbkslTSheVu1Dnwk)|Cone crusher|Roller crusher|Hammer crusher|
+|Put waste in bin|conveyor belt![](https://sc02.alicdn.com/kf/HTB1HVzLSpXXXXcnXXXXq6xXFXXXJ/China-manufacturer-harga-motorized-roller-conveyor-belt.jpg_350x350.jpg)| robotic arm![](https://www.trossenrobotics.com/Shared/Images/Product/PincherX-100-Robot-Arm/pin100_1.jpg)|
+|Detect waste level in bin|sensors|
+|Indication of bin being full|Light indication![](https://images-na.ssl-images-amazon.com/images/I/616K6QCzQSL._SL1149_.jpg)|Buzzer indication![](https://sc01.alicdn.com/kf/HTB1lgqrb5AKL1JjSZFoq6ygCFXaG/AD22-22MSD-Buzzer-indicator-light-with-CE.jpg_350x350.jpg)|Audio indication![](https://www.cui.com/products/image/getproductimage/230?typecode=mw)|7 Segment display![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY-9E74lljdHykgtFUFjjoMja-cYY29imguTMdm8zQJwW11KjF)|
+|Stop collecting waste|
+|Receive signal|Remote controlled![](https://cdn.sparkfun.com//assets/parts/1/3/1/4/0/14865-Infrared_Remote_Control-01.jpg)|cell phone controlled![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRHnohwGRB4XPRxgJ15RaclFp12g-AP_kY8jrju96CU4dhgt_l)|Voice controlled![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwadjB5qBQBmIr_LqH576EPXY8fHM-0nX9a9iBieSx6lOHmDk5)|Joystick![](https://i.ebayimg.com/images/i/273505907537-0-1/s-l1000.jpg)|
+|lifting and rotating|Lifter|Plucker|rotater|
+|Back to original position| 
+
+
+
+
+
 
 
 
