@@ -17,8 +17,41 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 ![](https://user-images.githubusercontent.com/46914317/52536240-d89f6f00-2d7d-11e9-88ee-a98f883d56df.jpg)
 ***
 # Functions of the system
-1.Waste detection
-1.
+1.Waste sensing.
+
+2.Crush waste.
+
+3.Buzzer indication. 
+
+4.Unloading waste.
+
+5.Sense living organisms.
+
+***
+## Functional structure(write detailed system, subfunction for each use case)
+
+|User cases|Sub functions|
+|----------|-------------|
+|Waste sensing|Sense the waste, give light indication, collect the waste, put it into the bin|
+|Crushing waste|Sense the material, crush it, crush only one item at a time|
+|Buzzer indication|Detect the waste level in the bin, activate the buzzer, stop collecting waste|
+|Unloading waste|Receive signals from remote, lift the bin and rotate towards garbage collecting bin, go back to original position|
+|Sense living organisms|Sense any living organism, turn over other direction , continue collecting waste|
+
+***
+## Morphological chart exploring the alternative means of achieving the subfunctions
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
+|---------|------|------|------|------|------|
+|waste sensing|sensors with LED light indication|cameras or vision tests|remote sensors|contact switches|ultrasonic sensors|
+|crushing waste|sensors and hydraulic press|
+|buzzer indication|
+|unloading waste|
+|sense living organisms|
+
+
+
+
+
 
 
 
