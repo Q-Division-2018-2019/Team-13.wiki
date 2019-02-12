@@ -45,6 +45,12 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 |Unloading waste|Receive signal, Lift the bin and rotate to dump waste, Go back to original position| 
 
 ***
+
+# Glass Box
+
+![](https://user-images.githubusercontent.com/46923763/52657687-38814b80-2f1f-11e9-871f-f1c919c2c9a8.jpg)
+
+
 ## Morphological chart by exploring the other alternative means of achieving the sub functions
 |Sub functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-------------|------|------|------|------|
