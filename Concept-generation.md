@@ -15,6 +15,8 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 
 ![](https://www.guru99.com/images/stories/blackbox.png)
 
+![](https://user-images.githubusercontent.com/46923763/52626157-98a0cf00-2ed8-11e9-8a82-142f60be72fc.jpg)
+
 
 
 ***
