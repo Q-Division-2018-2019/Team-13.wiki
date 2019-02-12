@@ -31,6 +31,9 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 
 5.Unloading waste.
 
+# Functional structure
+
+![](https://user-images.githubusercontent.com/46923763/52626210-b2daad00-2ed8-11e9-99a6-aaeb79aec0a7.jpg)
 ***
 ## Functional structure [write detailed system subfunctions for each user case]
 |User case|Sub functions|
