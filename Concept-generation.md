@@ -65,7 +65,10 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 
 ![](https://user-images.githubusercontent.com/46914317/52654339-c6593880-2f17-11e9-8e80-4931b827d3bb.jpg)
 
-CONCEPT DESIGN : 2
+## CONCEPT DESIGN : 2
+
+![](https://user-images.githubusercontent.com/46914317/52656759-0242cc80-2f1d-11e9-9f40-976b2eb59724.jpg)
+
 
 
 
