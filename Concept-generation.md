@@ -15,6 +15,8 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 
 ![](https://www.guru99.com/images/stories/blackbox.png)
 
+
+
 ***
 # Functions of the system
 1.Sense the waste.
