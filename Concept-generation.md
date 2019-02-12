@@ -59,6 +59,16 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 |Receive signal|Remote controlled![](https://cdn.sparkfun.com//assets/parts/1/3/1/4/0/14865-Infrared_Remote_Control-01.jpg)|cell phone controlled![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRHnohwGRB4XPRxgJ15RaclFp12g-AP_kY8jrju96CU4dhgt_l)|Voice controlled![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwadjB5qBQBmIr_LqH576EPXY8fHM-0nX9a9iBieSx6lOHmDk5)|Joystick![](https://i.ebayimg.com/images/i/273505907537-0-1/s-l1000.jpg)|
 |lifting and rotating|DC motors![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)|AC motors![](https://3.imimg.com/data3/GS/KM/MY-9156999/window-ac-motor-500x500.jpg)|
 
+***
+# Concept designing based on the means selected for various sub functions
+
+## CONCEPT 1
+
+![](https://user-images.githubusercontent.com/46914317/52654339-c6593880-2f17-11e9-8e80-4931b827d3bb.jpg)
+
+
+
+
 
 
 
