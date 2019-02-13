@@ -56,7 +56,7 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 |-------------|------|------|------|------|
 |Detection of waste|Radar sensing![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8lVqYb0FzfPg_gaSzhjy1EmqhANi6XNHuh5dOnsOyjQJZGMFS)|Camera sensor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9XmXlGUAWB2Mbh3sXX64Sj20nJ0aOSTdTTkaxwwi0r0Fi7rkg)|Photoelectric sensor![](https://5.imimg.com/data5/TR/LD/MY-3905351/photoelectric-sensor-switch-250x250.jpg)|Ultrasonic sensor![](https://ae01.alicdn.com/kf/HTB1K9qwCFuWBuNjSszbq6AS7FXal/Ultrasonic-Sonar-Module-Radiolink-Transmitting-Receiving-Hybrid-Ultrasonic-Sensor-SU04-for-PIXHAWK-MINI-PIX-Flight-Controller.jpg_640x640.jpg)|
 |Indication|Light indication![](https://www.sparkpcb.com/images/watermarked/1/detailed/2/16mm_220V_AC_Green_Colour_Panel_LED_Light_Indicator1.jpg)|Buzzer indication![](https://sc01.alicdn.com/kf/HTB1lgqrb5AKL1JjSZFoq6ygCFXaG/AD22-22MSD-Buzzer-indicator-light-with-CE.jpg_350x350.jpg)|LCD display![](https://5.imimg.com/data5/VG/FY/MY-43948449/16-x-2-lcd-display-500x500.jpg)
-|Picking waste|Vaccum pump![](https://i.ebayimg.com/images/g/kUIAAOSwMZJa9P4t/s-l300.jpg)|robotic arm![](https://www.trossenrobotics.com/Shared/Images/Product/PincherX-100-Robot-Arm/pin100_1.jpg)|3 Jaw gripper![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/16981456eca6e1498eb96dc9785f1c33/large.JPG)|raking system![](http://www.beachcleaner.com/uploads/5/8/9/9/5899959/giphy-2_orig.gif)
+|Picking waste|Shovel loader![](https://www.toyota-industries.com/csr/environment/technology/items/02_10.jpg)|robotic arm![](https://www.trossenrobotics.com/Shared/Images/Product/PincherX-100-Robot-Arm/pin100_1.jpg)|3 Jaw gripper![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/16981456eca6e1498eb96dc9785f1c33/large.JPG)|raking system![](http://www.beachcleaner.com/uploads/5/8/9/9/5899959/giphy-2_orig.gif)
 |crushing|Spring crusher![](http://people.duke.edu/~hueckel/projects/spring%20data/spring%20crusher%20schematic.jpg)|Hammer crusher![](https://st.mascus.com/imagetilewm/product/53e55bbb/hammer-ck21-p-hydraulic-multip,64a429a4.jpg)|Roller crusher![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm8PVaft8qcJWEx6jABG7PXrlPcQ1syC4YEOqalPH_Fc8vqhv4)|Impact crusher![](https://www.911metallurgist.com/blog/wp-content/uploads/2016/02/impact_mill_crusher.png)|
 |Put waste in bin|conveyor belt![](https://sc02.alicdn.com/kf/HTB1HVzLSpXXXXcnXXXXq6xXFXXXJ/China-manufacturer-harga-motorized-roller-conveyor-belt.jpg_350x350.jpg)| robotic arm![](https://www.trossenrobotics.com/Shared/Images/Product/PincherX-100-Robot-Arm/pin100_1.jpg)|
 |Detect waste level in bin|Radar sensing![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8lVqYb0FzfPg_gaSzhjy1EmqhANi6XNHuh5dOnsOyjQJZGMFS)|Camera sensor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9XmXlGUAWB2Mbh3sXX64Sj20nJ0aOSTdTTkaxwwi0r0Fi7rkg)|Photoelectric sensor![](https://5.imimg.com/data5/TR/LD/MY-3905351/photoelectric-sensor-switch-250x250.jpg)|touch sensors![](https://ae01.alicdn.com/kf/HTB1nmosNpXXXXcpXXXXq6xXFXXXC/10PCS-Light-Touch-Switch-Module-Capacitive-Touch-Sensor-TTP223B-Digital-Sensor-for-Arduino-Touch-module.jpg_640x640.jpg)|
@@ -76,6 +76,8 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 ![](https://user-images.githubusercontent.com/46914317/52656759-0242cc80-2f1d-11e9-9f40-976b2eb59724.jpg)
 
 ## CONCEPT DESIGN : 3
+
+![](https://user-images.githubusercontent.com/46914317/52683952-88d1cb00-2f6a-11e9-9287-9beb9cc097d7.jpg)
 
 
 
