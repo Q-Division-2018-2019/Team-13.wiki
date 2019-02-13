@@ -62,7 +62,7 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 |Detect waste level in bin|Radar sensing![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8lVqYb0FzfPg_gaSzhjy1EmqhANi6XNHuh5dOnsOyjQJZGMFS)|Camera sensor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9XmXlGUAWB2Mbh3sXX64Sj20nJ0aOSTdTTkaxwwi0r0Fi7rkg)|Photoelectric sensor![](https://5.imimg.com/data5/TR/LD/MY-3905351/photoelectric-sensor-switch-250x250.jpg)|touch sensors![](https://ae01.alicdn.com/kf/HTB1nmosNpXXXXcpXXXXq6xXFXXXC/10PCS-Light-Touch-Switch-Module-Capacitive-Touch-Sensor-TTP223B-Digital-Sensor-for-Arduino-Touch-module.jpg_640x640.jpg)|
 |Indication of bin being full|Light indication![](https://images-na.ssl-images-amazon.com/images/I/616K6QCzQSL._SL1149_.jpg)|Buzzer indication![](https://sc01.alicdn.com/kf/HTB1lgqrb5AKL1JjSZFoq6ygCFXaG/AD22-22MSD-Buzzer-indicator-light-with-CE.jpg_350x350.jpg)|Audio indication![](https://www.cui.com/products/image/getproductimage/230?typecode=mw)|7 Segment display![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY-9E74lljdHykgtFUFjjoMja-cYY29imguTMdm8zQJwW11KjF)|
 |Receive signal|Remote controlled![](https://cdn.sparkfun.com//assets/parts/1/3/1/4/0/14865-Infrared_Remote_Control-01.jpg)|cell phone controlled![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRHnohwGRB4XPRxgJ15RaclFp12g-AP_kY8jrju96CU4dhgt_l)|Voice controlled![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwadjB5qBQBmIr_LqH576EPXY8fHM-0nX9a9iBieSx6lOHmDk5)|Joystick![](https://i.ebayimg.com/images/i/273505907537-0-1/s-l1000.jpg)|
-|lifting and rotating|DC motors![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)|AC motors![](https://3.imimg.com/data3/GS/KM/MY-9156999/window-ac-motor-500x500.jpg)|
+|lifting and rotating|![](https://www.featurepics.com/StockImage/20080925/truck-unloading-sand-stock-image-908705.jpg)|DC motors![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)|AC motors![](https://3.imimg.com/data3/GS/KM/MY-9156999/window-ac-motor-500x500.jpg)|
 
 ***
 # Concept designing based on the means selected for various sub functions
@@ -74,6 +74,9 @@ Design an automated, compact, user friendly beach cleaning machine which collect
 ## CONCEPT DESIGN : 2
 
 ![](https://user-images.githubusercontent.com/46914317/52656759-0242cc80-2f1d-11e9-9f40-976b2eb59724.jpg)
+
+## CONCEPT DESIGN : 3
+
 
 
 
