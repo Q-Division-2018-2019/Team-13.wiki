@@ -4,6 +4,8 @@
 ***
 # CIRCUIT DIAGRAM OF ENTIRE SYSTEM
 ***
+![](https://user-images.githubusercontent.com/46914317/56597302-d1170480-660f-11e9-8e8c-244bba127863.png)
 
 # BILL OF MATERIALS
 ***
+
