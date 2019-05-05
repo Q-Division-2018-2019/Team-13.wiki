@@ -1,0 +1,47 @@
+== Subsystem Name : Dispensing unit
+
+== Fabrication process
+
+In this subsystem the main thing to be built is dustbin in which the waste is put into.We used foam sheet of 5mm thickness and fabricated into 4 squares of convenient size and joint each other using  L-clamps.We used again rack and pinion mechanism for the dustbin to be automated or remote controlled.For the bin when full to unload itself this rack pinion mechanism is used,where we use motor ton convert rotatory to linear motion.We used a buzzer and capacitive 
+sensors for the process of unloading waste.
+
+== Interaction aspect details
+
+As there is a link between crushing unit and dispensing unit, there is a spatial arrangement between these two sub systems.
+
+== Program
+
+#define ctsPin 35
+int buzzer=7;
+void setup() {
+Serial.begin(9600);
+pinMode(2,OUTPUT);
+pinMode(3,OUTPUT);
+pinMode(ctsPin,INPUT);
+}
+
+void loop() {
+  char data=Serial.read();
+  if(digitalRead(ctsPin)==HIGH)               //bin is full indication
+  {
+   tone(buzzer,500);
+   delay(500);
+   noTone(buzzer);
+  }
+if(data=='4')                                //dispensing
+{
+  digitalWrite(2,LOW);
+  digitalWrite(3,HIGH);
+  delay(800);
+  digitalWrite(2,HIGH);
+  digitalWrite(3,HIGH);
+  delay(1000);
+  digitalWrite(2,HIGH);
+  digitalWrite(3,LOW);
+  delay(800);
+  digitalWrite(2,HIGH);
+  digitalWrite(3,HIGH);
+}
+}
+
+== Built Sub system photo
