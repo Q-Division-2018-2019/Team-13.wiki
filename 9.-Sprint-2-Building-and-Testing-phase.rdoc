@@ -1,0 +1,117 @@
+==  Subsystem Name : Crushing unit
+
+== Fabrication Process
+
+In this process we needed three plates of acrylic sheet which of thickness 4mm which acted as base for three things,
+1.To place the rack and pinion for the sprint 3 unit.
+2.Second level to place the electronic components.
+3.Third level to place the crushing plate.
+For crushing purpose we used the rack and pinion mechanism where we fixed the DC motor of 30rpm and attached a square acrylic plate of 3mm which acts as crushing plate.So the plate used to move to and fro and crush materials because the rotatory motion of DC motor to linear motion.We drilled the rack so that we can fix the crushing plate.
+For crushing the materials the plate used as base is made up of cardboard and we have fixed a servo motor which flips at 30 degree so that the crushed materials get flipped into the dispensing unit.We even included movement of bot in this subsystem,we used two DC motors to back wheels.
+
+
+== Interaction aspects details
+
+Since waste flows from crushing unit to dispensing unit, there is a flow of material between these two sub systems. As there is a link between these sub systems there is a spatial arrangement.
+
+== Program
+
+#include<Servo.h>
+Servo s1;
+void setup() {
+  Serial.begin(9600);
+  pinMode(31,OUTPUT);
+  pinMode(33,OUTPUT);
+  pinMode(8,OUTPUT);
+  pinMode(9,OUTPUT);
+  pinMode(10,OUTPUT);
+  pinMode(11,OUTPUT);
+  s1.attach(6);
+  s1.write(0);
+}
+
+void loop() {
+   char data=Serial.read();
+
+if(data=='2')          //stop
+{
+  digitalWrite(8,HIGH);
+  digitalWrite(9,HIGH);
+  digitalWrite(10,HIGH);
+  digitalWrite(11,HIGH);
+}
+
+else if(data=='3')           //forward
+{
+  digitalWrite(8,HIGH);
+  digitalWrite(9,LOW);
+  digitalWrite(10,LOW);
+  digitalWrite(11,HIGH);
+  delay(1000);
+  digitalWrite(8,HIGH);
+  digitalWrite(9,HIGH);
+  digitalWrite(10,HIGH);
+  digitalWrite(11,HIGH);
+}
+
+else if(data=='5')           //right
+{
+  digitalWrite(8,HIGH);
+  digitalWrite(9,LOW);
+  digitalWrite(10,LOW);
+  digitalWrite(11,LOW);
+  
+  delay(1000);
+  digitalWrite(8,HIGH);
+  digitalWrite(9,HIGH);
+  digitalWrite(10,HIGH);
+  digitalWrite(11,HIGH);
+}
+
+else if(data=='6')           //left
+{
+  digitalWrite(8,LOW);
+  digitalWrite(9,LOW);
+  digitalWrite(10,LOW);
+  digitalWrite(11,HIGH);
+  delay(1000);
+  digitalWrite(8,HIGH);
+  digitalWrite(9,HIGH);
+  digitalWrite(10,HIGH);
+  digitalWrite(11,HIGH);
+}
+
+else if(data=='7')            //back
+{ 
+  digitalWrite(8,LOW);
+  digitalWrite(9,HIGH);
+  digitalWrite(10,HIGH);
+  digitalWrite(11,LOW);
+  delay(1000);
+  digitalWrite(8,HIGH);
+  digitalWrite(9,HIGH);
+  digitalWrite(10,HIGH);
+  digitalWrite(11,HIGH);
+}
+
+else if(data=='8')              //crushing
+{
+  digitalWrite(31,HIGH);
+  digitalWrite(33,LOW);
+  delay(500);
+  digitalWrite(31,HIGH);
+  digitalWrite(33,HIGH);
+  delay(500);
+  digitalWrite(31,LOW);
+  digitalWrite(33,HIGH);
+  delay(500);
+  digitalWrite(31,HIGH);
+  digitalWrite(33,HIGH);
+  s1.write(30);
+  delay(500);
+  s1.write(0);
+}
+}
+
+== Built sub system photo
+
