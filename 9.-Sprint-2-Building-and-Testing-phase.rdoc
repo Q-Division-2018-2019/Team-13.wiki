@@ -114,6 +114,7 @@ else if(data=='8')              //crushing
 }
 
 == Built sub system photo
+![https://user-images.githubusercontent.com/46914317/57204242-00e0e780-6fd4-11e9-87c5-12ab3de4e566.jpg]
 
 == Sprint 2 Functionality test report
 
