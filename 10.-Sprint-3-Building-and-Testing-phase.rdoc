@@ -45,6 +45,7 @@ if(data=='4')                                //dispensing
 }
 
 == Built Sub system photo
+![https://user-images.githubusercontent.com/46914317/57204243-01797e00-6fd4-11e9-8719-e78dba0ca0dc.jpg]
 
 == Sprint 3 Functionality test report
 According to the sprint 3 plane all the three sprints are interconnected and hence we had to attach the bin to the base of sprint 2.As the waste was crushed and and thrown into the bin,the base part of the bin was movable and its work was to open when the waste bin is full that will be sensed by capacitive touch sensor and indicated using the buzzer and we were able to come up with success in achieving this functionality and showed the guide about the working by 20th of April 2019.
