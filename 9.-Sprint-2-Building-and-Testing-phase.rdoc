@@ -115,3 +115,6 @@ else if(data=='8')              //crushing
 
 == Built sub system photo
 
+== Sprint 2 Functionality test report
+
+According to the plan we had to find compatibility between sprint 1 and sprint 2 subsystem.We had to fix the conveyor on the sprint 2 base and see to it that the waste collected in sprint 1 is properly reached to the crush plate,crushed as well as the plate had to flip at an angle of 30 degree using a servo motor so the waste falls in the bin and hence we were able to complete this functionality of crushing mechanism and showed it to the guide by 8th of April 2019. 
