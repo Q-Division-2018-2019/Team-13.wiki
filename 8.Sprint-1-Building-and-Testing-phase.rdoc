@@ -42,6 +42,10 @@ float getdistance()
 
 == Built sub system photo
 
+== Sprint 1 Functionality test report
+
+According to the plan of the sprint 1 we had to rotate the conveyor belt using the DC motor and collect the waste and hence this function was achieved by us, by making the DC motor rotate in clockwise direction and make the conveyor belt to collect the waste and pass it on to the subsystem 2.This functionality was completed and shown to guide by 30th of March 2019
+
 
 
 
