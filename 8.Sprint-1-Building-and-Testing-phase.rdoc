@@ -41,6 +41,7 @@ float getdistance()
 }
 
 == Built sub system photo
+![https://user-images.githubusercontent.com/46914317/57204244-01797e00-6fd4-11e9-9ba4-6171547f00a9.jpg]
 
 == Sprint 1 Functionality test report
 
